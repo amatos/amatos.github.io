@@ -19,11 +19,18 @@ tag = "tags"
 category = "categories"
 series = "series"
 
+[[menus.main]]
+name = "RSS"
+pre = "rss"
+url = "/index.xml"
+weight = 99
+
 [params]
 colorScheme = "blowfish"
 defaultAppearance = "light"
 autoSwitchAppearance = true
 enableSearch = true
+defaultSocialImage = "img/social-card.jpg"
 
 [params.homepage]
 layout = "background"
@@ -44,8 +51,6 @@ name = "Alberth Matos"
 links = [
   { github = "https://github.com/amatos" },
   { linkedin = "https://www.linkedin.com/in/alberthmatos" },
-  { facebook = "https://www.facebook.com/alberth.matos" },
-  { keybase = "https://keybase.io/alberthmatos" },
   { mastodon = "https://mstdn.social/@alberthmatos" },
 ]
 
