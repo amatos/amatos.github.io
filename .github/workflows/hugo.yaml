@@ -69,6 +69,8 @@ jobs:
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5
         with:
+          # Keep /.well-known (OpenPGP WKD); hidden files are dropped by default
+          include-hidden-files: true
           path: ./public
 
   # Deployment job
