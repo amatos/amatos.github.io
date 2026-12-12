@@ -1,7 +1,6 @@
 baseURL = "https://alberth.matos.cc/"
-languageCode = "en-us"
+locale = "en-us"
 title = "Thoughts Given Form"
-theme = "ananke"
 
 
 [params]
@@ -35,3 +34,7 @@ filename = "sitemap.xml"
 
 [permalinks]
 blog = '/:year/:month/:title/'
+
+[module]
+[[module.imports]]
+path = "github.com/theNewDynamic/gohugo-theme-ananke/v2"
