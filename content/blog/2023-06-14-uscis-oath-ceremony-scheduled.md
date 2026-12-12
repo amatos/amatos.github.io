@@ -1,12 +1,15 @@
 ---
-category: Citizenship
 date: 2023-06-14
 layout: post
 tags:
-- blog
-- citizenship
-- uscis
+  - citizenship
+  - uscis
 title: Approved! Oath ceremony scheduled!
+categories:
+  - Citizenship
+series:
+  - Citizenship
+series_order: 4
 ---
 
 And the wait is (_almost_) over.

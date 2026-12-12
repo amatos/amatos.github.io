@@ -1,12 +1,15 @@
 ---
-category: Citizenship
 date: 2023-05-09
 layout: post
 tags:
-- blog
-- citizenship
-- uscis
+  - citizenship
+  - uscis
 title: The waiting seems endless
+categories:
+  - Citizenship
+series:
+  - Citizenship
+series_order: 3
 ---
 
 I am not always the world's most patient person.

@@ -1,12 +1,12 @@
 ---
-category: Dreams
 date: 2018-02-01
 featured_image: "https://picsum.photos/g/1200/400?image=1056"
 layout: post
 tags:
-- blog
-- dreams
+  - dreams
 title: What's past is prologue
+categories:
+  - Dreams
 ---
 
 > We all were sea-swallow'd, though some cast again,

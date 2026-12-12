@@ -1,12 +1,15 @@
 ---
-category: Citizenship
 date: 2023-04-03
 layout: post
 tags:
-- blog
-- citizenship
-- uscis
+  - citizenship
+  - uscis
 title: The USCIS Interview
+categories:
+  - Citizenship
+series:
+  - Citizenship
+series_order: 2
 ---
 
 Another really smooth and frictionless visit to Cleveland's USCIS offices.

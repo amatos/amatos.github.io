@@ -1,11 +1,14 @@
 ---
-category: CMT
 date: 2022-05-09
 layout: post
 tags:
-- blog
-- CMT
+  - CMT
 title: The day before the bandages come off
+categories:
+  - CMT
+series:
+  - Feet surgery
+series_order: 3
 ---
 
 The bandages come off tomorrow!

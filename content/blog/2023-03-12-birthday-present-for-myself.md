@@ -1,14 +1,12 @@
 ---
-category: General
 date: 2023-03-12
 layout: post
 tags:
-- blog
-- changes
-- general
-- college
-- citizenship
+  - changes
+  - college
 title: Birthday present for myself!
+categories:
+  - General
 ---
 
 I'm turning 46 this year.

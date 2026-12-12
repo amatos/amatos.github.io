@@ -1,0 +1,16 @@
+{{ define "main" }}
+  <section class="relative isolate flex grow flex-col items-center justify-center overflow-hidden py-24 text-center">
+    <p class="mb-5 text-sm font-semibold uppercase tracking-[0.25em] text-primary-600 dark:text-primary-400">
+      Error 404
+    </p>
+    <h1 class="text-balance text-5xl font-black leading-[1.05] tracking-tighter text-neutral-900 dark:text-white sm:text-7xl">
+      Your haiku could not be found
+    </h1>
+    <p class="mt-8 text-balance text-xl italic leading-8 text-neutral-600 dark:text-neutral-300 sm:text-2xl sm:leading-9">
+      Try again later
+    </p>
+    <div class="mt-10">
+      {{ partial "cta-button.html" (dict "url" site.Home.RelPermalink "label" (i18n "error.404_home")) }}
+    </div>
+  </section>
+{{ end }}
