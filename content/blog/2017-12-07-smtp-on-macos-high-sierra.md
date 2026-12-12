@@ -1,12 +1,12 @@
 ---
 layout: post
 tags:
-- blog
-- MacOS
+  - MacOS
 title: Postfix relay on MacOS High Sierra (and later)
 date: 2017-12-07
-category: MacOS
 featured_image: /blog/etcpostfix.png
+categories:
+  - MacOS
 ---
 
 Every once in a while, I wipe and re-install my laptop. When I do that, I invariably have to remember to add smtp relaying via GMail to my local postfix configuration. Since it's something that I do so rarely, I've given up on trying to remember.

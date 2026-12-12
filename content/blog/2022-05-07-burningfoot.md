@@ -1,11 +1,14 @@
 ---
-category: CMT
 date: 2022-05-07
 layout: post
 tags:
-- blog
-- CMT
+  - CMT
 title: The Burningfoot festival
+categories:
+  - CMT
+series:
+  - Feet surgery
+series_order: 2
 ---
 
 I had foot surgery yesterday. The surgeon did a fantastic job, and I can't wait to walk again.

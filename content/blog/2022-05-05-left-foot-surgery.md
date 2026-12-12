@@ -1,11 +1,14 @@
 ---
-category: CMT
 date: 2022-05-05
 layout: post
 tags:
-- blog
-- CMT
+  - CMT
 title: Feet surgery
+categories:
+  - CMT
+series:
+  - Feet surgery
+series_order: 1
 ---
 
 At 45, it seems surprising for people to hear that I've never had any type of surgeries or broken bones.

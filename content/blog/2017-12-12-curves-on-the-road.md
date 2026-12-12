@@ -1,11 +1,9 @@
 ---
 title: Curves On The Road
-category: General
 date: 2017-12-12
 featured_image: /blog/snowy-road-IMG_0123.jpg
-tags:
-- blog
-- general
+categories:
+  - General
 ---
 
 Curves on the road can be dangerous, even when you know that they're there. All that it takes is one patch of unseen ice, and before you know it, you're sliding and spinning, trying to course-correct before you end up in a ditch...or worse, before you end up in on-coming traffic.

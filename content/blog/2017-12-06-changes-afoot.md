@@ -1,11 +1,9 @@
 ---
 title: Changes
 date: 2017-12-06
-category: General
 featured_image: "https://unsplash.it/1200/400?image=200"
-tags:
-- blog
-- general
+categories:
+  - General
 ---
 
 "Any road followed precisely to its end leads precisely nowhere. Climb the mountain just a little bit to test that it's a mountain. From the top of the mountain, you cannot see the mountain. -- Frank Herbert, DUNE"

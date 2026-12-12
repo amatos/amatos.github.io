@@ -1,12 +1,15 @@
 ---
-category: Citizenship
 date: 2023-07-03
 layout: post
 tags:
-- blog
-- citizenship
-- uscis
+  - citizenship
+  - uscis
 title: I'm a Citizen.
+categories:
+  - Citizenship
+series:
+  - Citizenship
+series_order: 5
 ---
 
 It's done.

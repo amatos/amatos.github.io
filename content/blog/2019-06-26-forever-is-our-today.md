@@ -1,12 +1,10 @@
 ---
-category: General
 date: 2019-06-26
 featured_image: etcpostfix.png
 layout: post
-tags:
-- blog
-- general
 title: Who wants to live forever
+categories:
+  - General
 ---
 
 But, definitely for a good long time.

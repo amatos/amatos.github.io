@@ -14,6 +14,11 @@ pagerSize = 10
 [outputs]
 home = ["HTML", "RSS", "JSON"]
 
+[taxonomies]
+tag = "tags"
+category = "categories"
+series = "series"
+
 [params]
 colorScheme = "blowfish"
 defaultAppearance = "light"

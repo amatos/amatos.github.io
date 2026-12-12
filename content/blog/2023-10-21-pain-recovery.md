@@ -2,10 +2,13 @@
 layout: post
 title: Pain recovery
 date: 2023-10-21
-category: CMT
 tags:
-  - blog
   - CMT
+categories:
+  - CMT
+series:
+  - Feet surgery
+series_order: 6
 ---
 If there is one difference between my right foot surgery compared to my left foot surgery, it's been the pain.  Or rather, the great deal _less_ pain.
 

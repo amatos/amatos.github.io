@@ -1,11 +1,14 @@
 ---
-category: CMT
 date: 2023-10-03
 layout: post
 tags:
-- blog
-- CMT
+  - CMT
 title: Feet surgery, part deux
+categories:
+  - CMT
+series:
+  - Feet surgery
+series_order: 5
 ---
 
 Since the left foot went so darned well (no, seriously, my surgeon was fantastic and recovery went really REALLY easy), it's time to do the other foot!

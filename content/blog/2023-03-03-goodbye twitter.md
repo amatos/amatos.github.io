@@ -1,10 +1,8 @@
 ---
 title: Goodbye, twitter.
 date: 2023-03-01
-category: General
-tags:
-  - blog
-  - general
+categories:
+  - General
 ---
 
 ![Just say no to Twitter/X](/images/no_twitter.png)

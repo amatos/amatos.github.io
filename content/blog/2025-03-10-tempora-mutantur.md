@@ -1,10 +1,8 @@
 ---
 title: Tempora mutantur, nos et mutamur in illis
 date: 2025-03-10
-category: General
-tags:
-- blog
-- general
+categories:
+  - General
 ---
 16th century german Caspar Huberinus, not Ovid, as it's frequently attributed to, but I do believe that it fits Ovid's themes.
 
